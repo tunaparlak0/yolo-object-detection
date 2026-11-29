@@ -1,0 +1,13 @@
+# datasets and training outputs (stored on Google Drive)
+datasets/
+runs/
+yolo_hw2/
+*.pt
+*.zip
+
+# notebook / python caches
+.ipynb_checkpoints/
+__pycache__/
+
+# secrets
+.env
