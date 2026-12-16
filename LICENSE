@@ -2,3 +2,14 @@ Copyright (c) 2026 Tuna Parlak. All rights reserved.
 
 The source code is public for viewing only. You may not use, copy, modify
 or distribute it without written permission.
+
+---
+
+Third-party data
+
+This license covers only my own code and content. The Aquarium Combined
+dataset (Roboflow, by Brad Dwyer) is not included in this repository and is
+not covered by this license; it is licensed under CC BY 4.0 by its original
+authors. Images from the dataset that appear in the notebook outputs or in
+the PDF report (for example detection results) remain under CC BY 4.0.
+Source: https://universe.roboflow.com/brad-dwyer/aquarium-combined/dataset/2
