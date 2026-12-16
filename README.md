@@ -20,3 +20,7 @@ Settings (epochs, batch size, image size, optimizer, learning rate) are in the *
 ## Data protocol
 Training uses the train split only; the best checkpoint is selected on the validation split only;
 the test split is evaluated once at the end.
+
+## License
+
+Copyright (c) 2026 Tuna Parlak. All rights reserved. The source code is public for viewing only and may not be used, copied, modified or distributed without written permission; see [LICENSE](LICENSE) for details.
